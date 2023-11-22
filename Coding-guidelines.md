@@ -3,8 +3,8 @@
 ## Flexible Components
 - **User Story**: As a developer using the Solid Design System, I want to build diverse apps for B2B and B2C customers without always asking the Solid team for help.
 - **Actions**:
+  - Provide flexibility to reduce dependencies on the Solid team.
   - Use slots, parts, and our event system to customize components as needed.
-  - Leverage the flexibility provided to reduce dependencies on the Solid team.
 
 ## Avoid Future Breaking Changes
 - **User Story**: As a developer, I want to trust Solid's updates and have less manual work when updating.
